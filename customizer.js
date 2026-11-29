@@ -525,7 +525,7 @@ function initCustomizer(root) {
     const colGapTop = 49;
     const widthTop = "200px";
     const fontSizeTop = "36px";
-    const topOffsetTop = 9;
+    const topOffsetTop = 13;
     const leftOffsetTop = 26;
 
     for (let r = 0; r < topRows; r++) {
@@ -1208,8 +1208,8 @@ function initCustomizer(root) {
       if (size === "medium") {
         const base = twoLines
           ? step(20, 18, 18, 18)
-          : step(22, 22, 16, 17);
-        const bottomScale = twoLines ? 0.85 : 1;
+          : step(22, 22, 18, 17);
+        const bottomScale = twoLines ? 0.9 : 1;
         return area === "bottom" ? Math.round(base * bottomScale) : base;
       }
       if (size === "large") {
