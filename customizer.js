@@ -837,7 +837,7 @@ function initCustomizer(root) {
         "ml-mix": {
           "mlmix-large-top4": { top: "39%", left: "19%", width: "140px", fontSize: "10px", textAlign: "center" },
           "mlmix-large-top5": { top: "41%", left: "50%", width: "140px", fontSize: "10px", textAlign: "center" },
-          "mlmix-large-top6": { top: "30%", left: "82%", width: "140px", fontSize: "10px", textAlign: "center" },
+          "mlmix-large-top6": { top: "30%", left: "81.8%", width: "140px", fontSize: "10px", textAlign: "center" },
           "mlmix-large-bottom7": { top: "56%", left: "29%", width: "140px", fontSize: "10px", textAlign: "center" },
           "mlmix-large-bottom8": { top: "54%", left: "75%", width: "140px", fontSize: "10px", textAlign: "center" },
         },
