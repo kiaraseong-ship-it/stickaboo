@@ -1504,7 +1504,7 @@ function initCustomizer(root) {
         } else {
           const fs = isMobile
             ? (len <= 5 ? 17 : len <= 7 ? 13 : len <= 9 ? 12 : 10)
-            : (len <= 5 ? 22 : len <= 7 ? 14 : len <= 9 ? 12 : 12);
+            : (len <= 5 ? 22 : len <= 7 ? 14 : len <= 9 ? 12 : 11);
           return { fs, lh1: clampPx(Math.max(8, fs - 2)) };
         }
       }
