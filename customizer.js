@@ -1201,7 +1201,7 @@ function initCustomizer(root) {
       if (size === "small") {
         const base = twoLines
           ? step(15, 14, 12, 10)
-          : step(18, 15, 13, 10);
+          : step(18, 12, 13, 10);
         const bottomScale = twoLines ? 0.9 : 1;
         return area === "bottom" ? Math.round(base * bottomScale) : base;
       }
