@@ -1067,7 +1067,7 @@ function initCustomizer(root) {
       // ✅ NORMAL
       // =========================
       if (size === "small") {
-        return Math.max(10, Math.round(fs * 0.85)) + "px";
+        return Math.max(10, Math.round(fs * 0.9)) + "px";
       }
 
       if (size === "medium") {
@@ -1200,7 +1200,7 @@ function initCustomizer(root) {
       // ✅ NORMAL
       if (size === "small") {
         const base = twoLines
-          ? step(15, 12, 12, 10)
+          ? step(16, 14, 12, 10)
           : step(18, 16, 13, 10);
         const bottomScale = twoLines ? 0.9 : 1;
         return area === "bottom" ? Math.round(base * bottomScale) : base;
@@ -1220,7 +1220,7 @@ function initCustomizer(root) {
       // ✅ MIX (너가 준 sml 규칙)
       if (size === "sml-mix" || size === "ml-mix") {
         if (area === "large-top") return twoLines ? step(20, 18, 20, 18) : step(32, 28, 24, 22);
-        if (area === "large-bottom") return twoLines ? step(30, 28, 24, 24) : step(38, 32, 30, 23);
+        if (area === "large-bottom") return twoLines ? step(30, 28, 24, 24) : step(38, 32, 30, 22);
         if (area === "medium") return twoLines ? step(20, 18, 17, 18) : step(26, 22, 20, 16);
         if (area === "small") return step(16, 16, 14, 11);
       }
