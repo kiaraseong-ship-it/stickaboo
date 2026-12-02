@@ -492,11 +492,11 @@ function initCustomizer(root) {
     const overlays = [];
 
     const rows = 10, cols = 3;
-    const rowGap = 9.7;
+    const rowGap = 9.4;
     const colGap = 32;
     const widthMedium = "130px";
     const fontSizeMedium = "32px";
-    const topOffset = 6.1;
+    const topOffset = 10.5;
     const leftOffset = 18;
 
     let id = 1;
