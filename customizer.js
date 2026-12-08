@@ -1101,7 +1101,7 @@ function initCustomizer(root) {
       }
 
       if ((size === "sml-mix" || size === "ml-mix") && area === "small") {
-        return Math.max(10, fs - 2) + "px";
+        return Math.max(10, fs - 1) + "px";
       }
 
       // fallback
