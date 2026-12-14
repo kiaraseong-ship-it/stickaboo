@@ -1223,7 +1223,7 @@ function initCustomizer(root) {
         if (area === "large-top") return twoLines ? step(20, 18, 20, 18) : step(32, 26, 24, 22);
         if (area === "large-bottom") return twoLines ? step(30, 28, 24, 24) : step(34, 30, 30, 22);
         if (area === "medium") return twoLines ? step(20, 18, 17, 18) : step(22, 18, 20, 16);
-        if (area === "small") return step(16, 14, 14, 11);
+        if (area === "small") return step(16, 14, 12, 11);
       }
 
       return 22;
