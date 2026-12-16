@@ -391,7 +391,7 @@ function initCustomizer(root) {
     const largeTopHeight = 26;
     const cellWidthLargeTop = 96 / largeTopCols;
     const spacingFactorTop = 1.44;
-    const topOffsetTop = 1.58;
+    const topOffsetTop = 1.62;
     const leftOffsetTop = 0.54;
     const widthLargeTop = "120px";
 
@@ -1203,7 +1203,7 @@ function initCustomizer(root) {
         const base = twoLines
           ? step(15, 14, 12, 10)
           : step(18, 15, 13, 10);
-        const bottomScale = twoLines ? 1 : 1;
+        const bottomScale = twoLines ? 0.9 : 1;
         return area === "bottom" ? Math.round(base * bottomScale) : base;
       }
       if (size === "medium") {
@@ -1220,9 +1220,9 @@ function initCustomizer(root) {
 
       // ✅ MIX (너가 준 sml 규칙)
       if (size === "sml-mix" || size === "ml-mix") {
-        if (area === "large-top") return twoLines ? step(20, 18, 20, 18) : step(32, 26, 24, 22);
-        if (area === "large-bottom") return twoLines ? step(30, 28, 24, 24) : step(34, 30, 30, 22);
-        if (area === "medium") return twoLines ? step(20, 18, 17, 18) : step(22, 18, 20, 16);
+        if (area === "large-top") return twoLines ? step(20, 22, 20, 18) : step(32, 26, 24, 22);
+        if (area === "large-bottom") return twoLines ? step(30, 30, 24, 24) : step(34, 30, 30, 22);
+        if (area === "medium") return twoLines ? step(20, 20, 17, 18) : step(22, 18, 20, 16);
         if (area === "small") return step(16, 14, 12, 11);
       }
 
