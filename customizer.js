@@ -1221,9 +1221,9 @@ function initCustomizer(root) {
       // ✅ MIX (너가 준 sml 규칙)
       if (size === "sml-mix" || size === "ml-mix") {
         if (area === "large-top") return twoLines ? step(20, 22, 20, 18) : step(36, 26, 24, 22);
-        if (area === "large-bottom") return twoLines ? step(30, 30, 24, 24) : step(40, 28, 28, 22);
-        if (area === "medium") return twoLines ? step(20, 20, 17, 18) : step(24, 18, 18, 16);
-        if (area === "small") return step(18, 14, 13, 11);
+        if (area === "large-bottom") return twoLines ? step(30, 30, 24, 24) : step(40, 30, 28, 22);
+        if (area === "medium") return twoLines ? step(20, 20, 17, 18) : step(24, 20, 18, 16);
+        if (area === "small") return step(18, 16, 13, 11);
       }
 
       return 22;
