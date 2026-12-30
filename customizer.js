@@ -1191,10 +1191,10 @@ function initCustomizer(root) {
         }
 
         if (size === "sml-mix" || size === "ml-mix") {
-          if (area === "large-top") return twoLines ? step(40, 34, 28, 24) : step(48, 44, 42, 36);
+          if (area === "large-top") return twoLines ? step(40, 34, 28, 24) : step(40, 32, 42, 36);
           // 변경 후
           if (area === "medium") return step(22, 20, 18, 17);
-          if (area === "small") return twoLines ? step(18, 16, 14, 12) : step(20, 18, 16, 14);
+          if (area === "small") return twoLines ? step(18, 16, 14, 12) : step(20, 16, 16, 14);
         }
       }
 
