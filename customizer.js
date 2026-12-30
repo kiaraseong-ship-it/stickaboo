@@ -1222,8 +1222,8 @@ function initCustomizer(root) {
       if (size === "sml-mix" || size === "ml-mix") {
         if (area === "large-top") return twoLines ? step(20, 22, 20, 18) : step(30, 26, 26, 22);
         if (area === "large-bottom") return twoLines ? step(30, 26, 26, 24) : step(36, 30, 30, 26);
-        if (area === "medium") return twoLines ? step(20, 18, 17, 18) : step(22, 20, 20, 18);
-        if (area === "small") return step(16, 13, 14, 11);
+        if (area === "medium") return twoLines ? step(20, 18, 17, 18) : step(24, 20, 20, 18);
+        if (area === "small") return step(18, 13, 14, 11);
       }
 
       return 22;
